@@ -1,42 +1,48 @@
-<h1 align="center">Hola, soy ERICK Jonel 🚀</h1>
-<p align="center">Estudiante de ingeniería de sistemas y software | Apasionado por el desarrollo backend y la optimización de entornos Linux.</p>
+<h1 align="center">Hola, soy ERICK Jonel</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ERICK-Jonel&color=blueviolet&style=flat-square" alt="Visitas al perfil" />
+  Estudiante de ingeniería en informática. Me enfoco en el desarrollo con Python, scripting y la configuración de entornos de trabajo en Linux. Utilizo herramientas de inteligencia artificial para asistir y agilizar mi flujo de trabajo diario.
 </p>
 
 ---
 
-### 🛠️ Stack Tecnológico y Herramientas
+<h3 align="left">🛠️ Stack y Tecnologías</h3>
 
 <p align="left">
-  <!-- Backend & Lenguajes -->
+  <!-- Lenguajes -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <br><br>
+  <!-- Herramientas y Backend -->
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Alembic-000000?style=for-the-badge&logo=alembic&logoColor=white" />
-  
-  <!-- Entorno & OS -->
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <br><br>
+  <!-- Entorno y OS -->
+  <img src="https://img.shields.io/badge/Manjaro_Linux-35BF5C?style=for-the-badge&logo=manjaro&logoColor=white" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zsh-000000?style=for-the-badge&logo=zsh&logoColor=white" />
 </p>
 
 ---
 
-### 📊 Estadísticas de GitHub
+<h3 align="left">📂 Proyectos</h3>
 
-<p align="center">
-  <img height="180px" src="https://github-readme-stats.vercel.app/api?username=ERICK-Jonel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ERICK-Jonel&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ERICK-Jonel&theme=tokyonight&hide_border=true" />
-</p>
+<ul>
+  <li><b>yt-cli:</b> Script de línea de comandos empaquetado con <code>pyproject.toml</code> para su instalación y uso local.</li>
+  <li><b>Simulador de Máquinas de Estado Finito:</b> Prototipo funcional desarrollado en Python (ejecución directa del script principal mediante instalación manual de dependencias).</li>
+</ul>
 
 ---
 
-### 🤝 Conecta conmigo
-- 🐙 GitHub: [@ERICK-Jonel](https://github.com/ERICK-Jonel)
+<h3 align="left">📫 Contacto</h3>
+
+<p align="left">
+  <a href="mailto:1001.30019201.ucla@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
