@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy ERICK Jonel</h1>
 
 <p align="center">
-  Estudiante de ingeniería en informática. Me especializo en el desarrollo con Python, la creación de herramientas para la terminal (CLI) y la automatización en entornos Linux. Aunque tengo bases en desarrollo web, mi enfoque principal está en el backend, la arquitectura de sistemas y la construcción de software eficiente para la línea de comandos asistido por inteligencia artificial.
+  Estudiante de ingeniería en informática. Me gusta programar en Python, hacer scripts y probar cosas en Linux. Le pego un poco a la web y al desarrollo en general, pero me llama más la atención crear herramientas de terminal y automatizar tareas. Me apoyo eficientemente en inteligencia artificial para el desarrollo.
 </p>
 
 ---
