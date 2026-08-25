@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy ERICK Jonel</h1>
 
 <p align="center">
-  Estudiante de ingeniería en informática. Me enfoco en el desarrollo con Python, scripting y la configuración de entornos de trabajo en Linux. Utilizo herramientas de inteligencia artificial para asistir y agilizar mi flujo de trabajo diario.
+  Estudiante de ingeniería en informática. Me especializo en el desarrollo con Python, la creación de herramientas para la terminal (CLI) y la automatización en entornos Linux. Aunque tengo bases en desarrollo web, mi enfoque principal está en el backend, la arquitectura de sistemas y la construcción de software eficiente para la línea de comandos asistido por inteligencia artificial.
 </p>
 
 ---
@@ -34,7 +34,7 @@
 
 <ul>
   <li><b>yt-cli:</b> Script de línea de comandos empaquetado con <code>pyproject.toml</code> para su instalación y uso local.</li>
-  <li><b>Simulador de Máquinas de Estado Finito:</b> Prototipo funcional desarrollado en Python (ejecución directa del script principal mediante instalación manual de dependencias).</li>
+  <li><b>Simulador de Máquinas de Estado Finito (MEF):</b> Prototipo funcional desarrollado en Python (proyecto de estructuras discretas II, ejecución directa del script principal).</li>
 </ul>
 
 ---
